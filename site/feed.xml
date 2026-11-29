@@ -102,6 +102,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Qantas Flies 8 Hours to Nowhere, LAX Shakes Mid-Landing, and a Napkin Shuts Down Buffalo Airport</title>
+      <description><![CDATA[A Qantas 787 bound for Dallas turns into a very expensive sightseeing tour after debris turns up on the runway. A 5.0 earthquake interrupts a Delta landing at LAX mid-approach, and a bomb threat scrawled on a napkin gets a Southwest 737 quarantined in Buffalo. Plus, SeaTac picks a fight with its own airport, and United does something genuinely nice for a Texas high school band.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-11-29.mp3" length="3853626" type="audio/mpeg"/>
+      <guid isPermaLink="false">574b766feff407b8cbb226fe6dd20fd0</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Norse Atlantic's Planes Get Snatched Mid-Air, Two American Jets Swap Paint at Reagan, and Delta's Ghost Airline Tails</title>
       <description><![CDATA[Norse Atlantic's collapse gets a wild final chapter as lessors repossess planes literally mid-flight. Two American Airlines 737s collide on a DCA taxiway and force a go-around, Italy almost guts its busiest airport's schedule over EU border chaos, and we explain why some Delta jets are still wearing a dead airline's name. Plus, an update on the Qantas-Boeing widebody drama we've been watching all week.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-11-28.mp3" length="3964385" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-02.mp3" length="3716955" type="audio/mpeg"/>
       <guid isPermaLink="false">2c5676e9dc7a3394becc66a8dff0e9da</guid>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Runway Briefing: United's Stranded Seats, Delta's Hawaii Whiplash, and JetBlue Buys Its Way Into LaGuardia</title>
-      <description><![CDATA[United bought hundreds of fancy lie-flat seats for a plane that still doesn't exist, and now they might not even fit. Delta can't decide if it wants to fly to Hawaii or not. Plus, JetBlue pays nearly sixty million bucks for old Spirit slots, and United's new app feature quietly makes life miserable for airline employees flying standby.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-01.mp3" length="3464925" type="audio/mpeg"/>
-      <guid isPermaLink="false">41cd74805bacb4e401c8424aeef8693f</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
