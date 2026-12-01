@@ -14,6 +14,14 @@
     <atom:link href="https://RyanHolstein.github.io/runway-briefing/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Weekly Deep Dive: The Tariff That Could Break Regional Flying</title>
+      <description><![CDATA[Trump's proposed 10 percent tariff on Brazilian-built Embraer E175s sounds like a straightforward trade story, but it lands in the middle of a regional aviation system already buckling under pilot fatigue and thin margins. Ryan and Hope dig into why there's no real American alternative to the E175, who actually pays when a tariff hits an airplane instead of a toaster, and what this means for the small-city flights that depend on this exact jet.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-11-30.mp3" length="19371615" type="audio/mpeg"/>
+      <guid isPermaLink="false">e92a66bf086e50cf30a7194880ea3c86</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Weekly Deep Dive: Can $50 Billion Fix an FAA That Lost Control of Its Own System?</title>
       <description><![CDATA[The November 15 ground stop wasn't just a bad day for air travel — it exposed a contractor working without FAA oversight, pulled in the FBI over hacking concerns, and revealed that air traffic control still runs on floppy disks. This week, Ryan and Hope dig into Sean Duffy's $50 billion funding push, ask whether money can fix a culture problem, and look at what other countries are doing better.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-11-23.mp3" length="20714518" type="audio/mpeg"/>
@@ -99,6 +107,14 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-09-07.mp3" length="19667949" type="audio/mpeg"/>
       <guid isPermaLink="false">63d9c8ec99001b56b4520d131bdbdc36</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Norse Atlantic Goes Under For Good, the A220 Gets Grounded in Fog, and Boeing's 777X Slips to 2027 — Again</title>
+      <description><![CDATA[Norse Atlantic's bankruptcy saga gets its final chapter, and it's messier than you'd think. The FAA just banned A220 takeoffs in freezing fog, which is a problem for Delta, JetBlue, and Breeze. Plus Boeing's 777X slips yet again, a Trump visa rule is quietly costing Boeing sales to Airbus, and an easyJet landing in Edinburgh gets very tense, very fast.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-01.mp3" length="4325502" type="audio/mpeg"/>
+      <guid isPermaLink="false">e094fafc14e90115be5e2739eba094ce</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -795,22 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-05.mp3" length="3644230" type="audio/mpeg"/>
       <guid isPermaLink="false">ebdefcc47fdf33d59f2a7e25d62b3dfa</guid>
       <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>American's Widebody Gamble, Boeing's Air Force One Cracks, and Ukraine Warns the Skies Over Russia Are Closing</title>
-      <description><![CDATA[American Airlines is dangling up to 65 widebody jets in front of Airbus after years of retiring planes it probably shouldn't have. Boeing's Air Force One replacement is now getting patched for cracks on top of a $3 billion overrun, and Zelensky just told every airline still flying over Russia that the sky is about to get a lot less friendly. Plus, Emirates finally makes premium economy look like a real cabin instead of an afterthought.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-04.mp3" length="3418114" type="audio/mpeg"/>
-      <guid isPermaLink="false">f6db605527cb543ad3941b9e0b8e1055</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Air Canada Goes Big, Southwest Gets Lounges, and a Cuba Flight Turns Into a Bomb Joke Nobody Should've Made</title>
-      <description><![CDATA[Air Canada just announced its biggest international expansion ever, and Southwest — the airline that used to brag about not having assigned seats — is building actual airport lounges with Chase. Plus, Zelensky tells airlines to stay out of Russian airspace entirely, Delta has a scary pattern with sick pilots, and one passenger in Miami picks the worst possible joke to make at a gate agent.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-03.mp3" length="3613719" type="audio/mpeg"/>
-      <guid isPermaLink="false">261f9dad18c6124d139e5fcc7eb549fc</guid>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
