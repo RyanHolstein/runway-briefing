@@ -110,6 +110,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Episode title — Allegiant Finally Gets Wi-Fi, Delta Drops a Billion on Old Planes, and Qantas Can't Catch a Break</title>
+      <description><![CDATA[Allegiant becomes the last major U.S. airline to add Wi-Fi, and it's going with Amazon's unproven satellite network. Delta is spending a billion dollars making 20-year-old A330s nicer than its brand new jets, Qantas swaps nonstop misery for a 787, and we finally get an answer on what caused last month's nationwide ground stop.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-02.mp3" length="3729074" type="audio/mpeg"/>
+      <guid isPermaLink="false">4bc9520668d3061f90897f120c843983</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Norse Atlantic Goes Under For Good, the A220 Gets Grounded in Fog, and Boeing's 777X Slips to 2027 — Again</title>
       <description><![CDATA[Norse Atlantic's bankruptcy saga gets its final chapter, and it's messier than you'd think. The FAA just banned A220 takeoffs in freezing fog, which is a problem for Delta, JetBlue, and Breeze. Plus Boeing's 777X slips yet again, a Trump visa rule is quietly costing Boeing sales to Airbus, and an easyJet landing in Edinburgh gets very tense, very fast.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-01.mp3" length="4325502" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-06.mp3" length="3729075" type="audio/mpeg"/>
       <guid isPermaLink="false">ee3497bae63a6961ce86ef8747dc0df6</guid>
       <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Qantas Dumps the A380 Early, Virgin Cuts North America, and DOT Lets Airlines Off the Hook for Your Hotel</title>
-      <description><![CDATA[Qantas just moved up the retirement of its superjumbo fleet by four years — turns out betting on four engines was a mistake everyone's making now. Plus, Virgin Atlantic quietly axes five long-haul routes to North America, Frontier packs up from JFK after just two years, and a new DOT rule means your broken plane might not get you a hotel room anymore.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-05.mp3" length="3644230" type="audio/mpeg"/>
-      <guid isPermaLink="false">ebdefcc47fdf33d59f2a7e25d62b3dfa</guid>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
