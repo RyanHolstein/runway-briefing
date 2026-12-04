@@ -110,6 +110,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>JFK's New $4 Billion Terminal, Seattle's Runway Headache, and Air France-KLM Becomes... Aravel?</title>
+      <description><![CDATA[JFK finally opens its long-awaited Terminal 6, and it's a genuine upgrade after decades of embarrassing infrastructure. Seattle-Tacoma gets hit with a construction freeze right as its controversial third runway finally starts paying off, Air France-KLM rebrands into something called Aravel Group, and Virgin Australia flight attendants are about to stop selling you snacks out of pure spite.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-04.mp3" length="3862821" type="audio/mpeg"/>
+      <guid isPermaLink="false">6f1350a4f62ad528eeed1752f22b0675</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Runway Briefing — Delta's Singapore Flex, SIA's Billion-Dollar Facelift, and Reagan National's Helicopter Mess Rolls On</title>
       <description><![CDATA[Delta jumps back into Singapore after an eight-year hiatus, and it tells you everything about where the transpacific battle is headed. Singapore Airlines drops over a billion and a half on new cabins to stay ahead of the pack, Boeing's 737 MAX 10 finally clears the last hurdle in Canada, and the Reagan National helicopter saga gets another unsettling update.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-03.mp3" length="3852372" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-08.mp3" length="4100223" type="audio/mpeg"/>
       <guid isPermaLink="false">aaba57aba5f9ed023a3d01de75c8e701</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Amazon's Deadly Miami Crash, United Flies Back to Tel Aviv, and a Duct-Taped Passenger Loses His Job</title>
-      <description><![CDATA[A cargo 767 overruns the runway in Miami and it's fatal — we break down what we know so far. United beats Delta back into Tel Aviv as Middle East service slowly reopens, and the guy who got duct-taped to his American Airlines seat has now lost his job too. Plus, a preserved A340 goes out in flames and a Southwest bag drop gets someone sued.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-07.mp3" length="3679756" type="audio/mpeg"/>
-      <guid isPermaLink="false">3e3411237e648ba4eb689f3b80b3c292</guid>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
