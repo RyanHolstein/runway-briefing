@@ -110,6 +110,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Norse Atlantic Goes Dark, DOT Takes On Seat Fees, and Business Class Doors That Won't Even Close</title>
+      <description><![CDATA[Norse Atlantic's whole 787 fleet gets yanked back by lessors as the airline heads into bankruptcy court. The DOT is finally cracking down on airlines charging parents to sit next to their own kids, and it turns out those fancy business class suite doors you've seen on Instagram? A lot of them don't actually close. Plus, why American and United are still flying 777s older than some of their pilots.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-05.mp3" length="3515497" type="audio/mpeg"/>
+      <guid isPermaLink="false">c94f2ac8819e2fcf5f96742856a94904</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>JFK's New $4 Billion Terminal, Seattle's Runway Headache, and Air France-KLM Becomes... Aravel?</title>
       <description><![CDATA[JFK finally opens its long-awaited Terminal 6, and it's a genuine upgrade after decades of embarrassing infrastructure. Seattle-Tacoma gets hit with a construction freeze right as its controversial third runway finally starts paying off, Air France-KLM rebrands into something called Aravel Group, and Virgin Australia flight attendants are about to stop selling you snacks out of pure spite.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-04.mp3" length="3862821" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-09.mp3" length="3810577" type="audio/mpeg"/>
       <guid isPermaLink="false">e83c463b9b1dc0da52482d23b16b5bc6</guid>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>NTSB Details the Miami Crash, Delta's Scary Descent, and American Kills First Class (Sort Of)</title>
-      <description><![CDATA[NTSB briefs reporters on the fatal Prime Air 767 crash we covered yesterday, and it's grim. A Delta 737 makes an emergency dive from 35,000 feet after a depressurization scare over the Mojave. Plus, American Airlines is killing off its actual first class cabin while still honoring $250,000 lifetime passes for it, and Delta keeps quietly abandoning JFK even as Frontier heads for the exit entirely.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-08.mp3" length="4100223" type="audio/mpeg"/>
-      <guid isPermaLink="false">aaba57aba5f9ed023a3d01de75c8e701</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
