@@ -110,6 +110,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>KLM's Vanishing Flights, Porter Pilots Threaten Christmas, and American Kills Off First Class</title>
+      <description><![CDATA[KLM quietly cancels over 90 intercontinental flights as its fleet comes up short, Porter Airlines pilots vote nearly unanimously to strike right before the holidays, and the FAA slaps a second emergency order on the Airbus A220 in one week. Plus, American Airlines says goodbye to international first class — and what that tells you about where the front of the plane is headed.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-06.mp3" length="4066785" type="audio/mpeg"/>
+      <guid isPermaLink="false">057bb8a40bb9515bf1dd2b4a29be7ee2</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Norse Atlantic Goes Dark, DOT Takes On Seat Fees, and Business Class Doors That Won't Even Close</title>
       <description><![CDATA[Norse Atlantic's whole 787 fleet gets yanked back by lessors as the airline heads into bankruptcy court. The DOT is finally cracking down on airlines charging parents to sit next to their own kids, and it turns out those fancy business class suite doors you've seen on Instagram? A lot of them don't actually close. Plus, why American and United are still flying 777s older than some of their pilots.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-05.mp3" length="3515497" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-10.mp3" length="3972746" type="audio/mpeg"/>
       <guid isPermaLink="false">9c04a24712c903d8c9e486051d52abac</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Amazon's 767 Crash Gets Grimmer, London Grinds to a Halt, and Delta Quietly Shrinks Vegas</title>
-      <description><![CDATA[The NTSB drops new flight data from Sunday's fatal Amazon cargo crash in Miami, and it raises more questions than it answers. Heathrow and the rest of London's airports basically shut down after an air traffic control glitch, Delta trims five routes heading into winter, and American and Hyatt are calling it quits. Plus, GE just wrote an $11.75 billion check to fix a problem that's been grounding planes.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-09.mp3" length="3810577" type="audio/mpeg"/>
-      <guid isPermaLink="false">e83c463b9b1dc0da52482d23b16b5bc6</guid>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
