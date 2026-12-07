@@ -1,0 +1,29 @@
+{
+  "title": "Weekly Deep Dive: The A220's Freezing Fog Problem and What It Says About Who's Actually Watching the Skies",
+  "summary": "The FAA hit the Airbus A220 with two emergency safety orders in a single week \u2014 first a mid-flight throttle jam, then a freezing fog takeoff ban tied to engine stall risk. Ryan and Hope dig into what's actually wrong with this plane, why Delta, JetBlue, and Breeze are suddenly staring down winter scheduling nightmares, and why this might say more about the FAA's oversight capacity than about Airbus engineering.",
+  "date": "2026-12-07",
+  "type": "weekly",
+  "topic": {
+    "topic": "The Airbus A220's emergency grounding in freezing fog conditions and the broader safety and certification crisis it reveals.",
+    "why": "The FAA issued two emergency orders on the A220 in one week, grounding takeoffs in freezing fog due to engine stall risks. This affects three major U.S. carriers (Delta, JetBlue, Breeze) operating new aircraft, signals potential design flaws in a jet that's supposed to be the future of narrowbody flying, and raises hard questions about Airbus certification processes and the FAA's oversight\u2014especially given recent ATC failures and other A220 issues reported this week.",
+    "key_facts": [
+      "FAA issued second emergency airworthiness directive on A220 within one week over freezing fog engine stall concerns",
+      "Delta, JetBlue, and Breeze Airways all operate A220s and are directly impacted by takeoff restrictions",
+      "A220 had mid-flight throttle jam incident triggering first safety order earlier in the week",
+      "Multiple airlines now face operational constraints on a relatively new aircraft type with years of service life ahead",
+      "Broader context: ATC system failures, Boeing delays, and FAA credibility questions make this a symptom of larger industry certification/oversight problems"
+    ],
+    "related_articles": [
+      "[Simple Flying] Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+      "[Paddle Your Own Kanoo] FAA Grounds Airbus A220s in Freezing Fog Over Engine Stall Concerns: Breeze, Delta and JetBlue Impacted",
+      "[Simple Flying] FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk",
+      "[Simple Flying] 5 Airbus A220 Operators With Cold-Weather Hubs, But Only 2 Fall Under The FAA's Proposed Freezing-Fog Takeoff Rule"
+    ],
+    "angles": [
+      "Is the A220 a flawed design or a certification failure? What does this mean for Airbus's reputation as Boeing stumbles?",
+      "How much operational disruption can airlines absorb on a new fleet? What's the financial and scheduling impact on Delta, JetBlue, and Breeze?",
+      "Does this expose deeper FAA oversight problems alongside recent ATC failures and Boeing 737 MAX issues? Is there a systemic certification crisis?",
+      "Cold-weather hubs like Denver and Minneapolis are affected\u2014how does this impact winter operations and schedule reliability for affected carriers?"
+    ]
+  }
+}
