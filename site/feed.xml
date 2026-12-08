@@ -14,6 +14,14 @@
     <atom:link href="https://RyanHolstein.github.io/runway-briefing/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Weekly Deep Dive: The A220's Freezing Fog Problem and What It Says About Who's Actually Watching the Skies</title>
+      <description><![CDATA[The FAA hit the Airbus A220 with two emergency safety orders in a single week — first a mid-flight throttle jam, then a freezing fog takeoff ban tied to engine stall risk. Ryan and Hope dig into what's actually wrong with this plane, why Delta, JetBlue, and Breeze are suddenly staring down winter scheduling nightmares, and why this might say more about the FAA's oversight capacity than about Airbus engineering.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-12-07.mp3" length="20450367" type="audio/mpeg"/>
+      <guid isPermaLink="false">3503364337a35ecf5eaa15f3b087fa3c</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Weekly Deep Dive: The Tariff That Could Break Regional Flying</title>
       <description><![CDATA[Trump's proposed 10 percent tariff on Brazilian-built Embraer E175s sounds like a straightforward trade story, but it lands in the middle of a regional aviation system already buckling under pilot fatigue and thin margins. Ryan and Hope dig into why there's no real American alternative to the E175, who actually pays when a tariff hits an airplane instead of a toaster, and what this means for the small-city flights that depend on this exact jet.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-11-30.mp3" length="19371615" type="audio/mpeg"/>
@@ -107,6 +115,14 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-09-07.mp3" length="19667949" type="audio/mpeg"/>
       <guid isPermaLink="false">63d9c8ec99001b56b4520d131bdbdc36</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Drunk Captain, American's Vanishing Routes, and BA Torches Its Own Alliance</title>
+      <description><![CDATA[An American Airlines captain shows up to Heathrow drunk with cocaine in his pocket and somehow walks free. American quietly guts ten routes for spring, British Airways picks a fight with its own alliance partner over frequent flyer status, and Emirates' record-breaking 777X order reveals just how much Boeing is charging these days. Plus, JetBlue's reliability completely falls apart in November.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-08.mp3" length="3884973" type="audio/mpeg"/>
+      <guid isPermaLink="false">3e9aa2cc75f7c65ba7b0e210185c1728</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -795,22 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-13.mp3" length="3804726" type="audio/mpeg"/>
       <guid isPermaLink="false">f978f7a20e2e9735838f3905fd3d1d34</guid>
       <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>United's Orphaned Seats, Ryanair Clips a Wingtip in Dublin, and the Sonic Boom Ban Might Be Ending</title>
-      <description><![CDATA[United has hundreds of business class seats sitting in storage for a plane it still can't fly, and the story is somehow both hilarious and expensive. Plus, a Ryanair 737 MAX scrapes a wingtip aborting a landing in Dublin crosswinds, the FAA quietly moves to end the 53-year ban on supersonic flight over the US, and Nashville's airport might soon be named after Dolly Parton.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-12.mp3" length="3505049" type="audio/mpeg"/>
-      <guid isPermaLink="false">a58753eb9c8732b2cd281d3e72484c75</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>25 Years Since 9/11, Emirates Finally Gets Berlin, and JetBlue Hits Pause on Growth</title>
-      <description><![CDATA[It's the 25th anniversary of 9/11, and we look at how the day still shapes everything from cockpit doors to TSA water bottle rules — plus a wild story about a Korean Air 747 almost getting shot down hours after the attacks. Also today: Emirates wins its Berlin fight while Algeria slams its airspace shut on UAE carriers, and JetBlue quietly pushes 44 new jets off into the future.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-11.mp3" length="3732001" type="audio/mpeg"/>
-      <guid isPermaLink="false">5c5736d1cf0da5cf775a84a524cacf2c</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
