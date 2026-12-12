@@ -118,6 +118,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>American Flirts With Airbus, JetBlue's Bankruptcy Tightrope, and a Reno Go-Around Nobody Signed Up For</title>
+      <description><![CDATA[American Airlines is actually, maybe, possibly considering Airbus widebodies — eight years after walking away from that exact plane. JetBlue's sale talks with United and Southwest quietly died, so what's next? Plus a Southwest 737 MAX gets a nasty windshear surprise over Reno, and we close out the DC-9 era in Minneapolis.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-12.mp3" length="3746629" type="audio/mpeg"/>
+      <guid isPermaLink="false">9878b1f0036b3a9dbd87f398b62415ca</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Heathrow's Terminal Tantrum, Etihad's Weird Logic, and Boeing's Mixed Bag</title>
       <description><![CDATA[Delta and Virgin Atlantic are furious about getting bounced from their own terminal at Heathrow, and the reasoning behind it is actually pretty interesting. Etihad's CEO explains why the airline is skipping premium economy, and it's one of the more baffling arguments we've heard all year. Plus, Boeing hits a milestone in Everett while still handing out layoff notices, and quick hits on Southwest's glacial pace toward first class and SpiceJet's rough week.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-11.mp3" length="3867001" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-17.mp3" length="3742868" type="audio/mpeg"/>
       <guid isPermaLink="false">eccdf7f21e0c6bb106a1637ce26bbec2</guid>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>American's XLR Seats Keep Breaking, Delta Quietly Cuts 21 Cities, and Qatar Backs Off Its Avios Crackdown</title>
-      <description><![CDATA[American's shiny new A321XLRs have a business class problem — the seats keep getting stuck. Plus, Delta's been trimming long-haul cities you probably didn't notice, Breeze pilots call in a federal mediator, and Qatar Airways quietly walks back one of the more annoying loyalty changes we've covered this year.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-16.mp3" length="4122793" type="audio/mpeg"/>
-      <guid isPermaLink="false">c127070a981b4904364646aec6fb0b34</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
