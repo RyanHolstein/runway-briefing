@@ -118,6 +118,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>United's Flex Over Sapporo, JetBlue's Identity Crisis, and Qatar's Seat Chaos</title>
+      <description><![CDATA[United just launched the first-ever US flight to Japan's ski country, and we dig into why that's part of a bigger pattern. Plus, why JetBlue keeps struggling despite doing almost everything right, Qatar Airways' plan to fix 25 different cabin layouts, and Air Canada flight attendants fighting back over sick leave discipline.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-13.mp3" length="4168767" type="audio/mpeg"/>
+      <guid isPermaLink="false">28bb147453d08dfe0ebe2d0c16b9165c</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>American Flirts With Airbus, JetBlue's Bankruptcy Tightrope, and a Reno Go-Around Nobody Signed Up For</title>
       <description><![CDATA[American Airlines is actually, maybe, possibly considering Airbus widebodies — eight years after walking away from that exact plane. JetBlue's sale talks with United and Southwest quietly died, so what's next? Plus a Southwest 737 MAX gets a nasty windshear surprise over Reno, and we close out the DC-9 era in Minneapolis.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-12.mp3" length="3746629" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-18.mp3" length="3948922" type="audio/mpeg"/>
       <guid isPermaLink="false">a7573d9f48178e6e53c117ae118e32ef</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Fuel Prices Force Airline Cutbacks, American's Basic Economy Backfires, and Etihad's A380 Finally Comes Home</title>
-      <description><![CDATA[Fuel prices spike thanks to the Iran situation, and suddenly American, United, and Southwest are all quietly cutting flights instead of adding them. Plus, American admits it may have gone too far with Basic Economy, Etihad finally reactivates its last grounded A380 after six and a half years, and yes, we have to talk about the dog on the Southwest flight.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-17.mp3" length="3742868" type="audio/mpeg"/>
-      <guid isPermaLink="false">eccdf7f21e0c6bb106a1637ce26bbec2</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
