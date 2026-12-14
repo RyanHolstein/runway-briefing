@@ -1,0 +1,31 @@
+{
+  "title": "Weekly Deep Dive: Boeing's 777X and the Seal That Won't Stay Sealed",
+  "summary": "GE's fix for a cracked engine seal on the 777X's GE9X engine just failed testing, forcing a scramble to \"Plan B\" and pushing an already seven-year certification saga even further out. Ryan and Hope dig into why Boeing's flagship widebody is taking longer to certify than the 747 did in 1969, who's exposed with billions in orders on the line, and whether this is the moment Airbus quietly wins the widebody war.",
+  "date": "2026-12-14",
+  "type": "weekly",
+  "topic": {
+    "topic": "Boeing 777X certification crisis deepens as GE's engine seal fix fails, threatening delivery timelines and forcing backup solutions",
+    "why": "This story has appeared in multiple sources across the week with escalating severity, represents billions in potential losses for Boeing and airlines, directly impacts aircraft deliveries for major carriers, and reveals deeper manufacturing/quality issues that extend beyond this single aircraft type. The failure of GE's primary fix means Boeing's most important widebody program faces further delays when the company can least afford them.",
+    "key_facts": [
+      "GE9X engine seal fix that Boeing was relying on has failed testing, forcing implementation of 'Plan B' solution",
+      "Boeing 777X has been in certification testing for 7+ years compared to 10 months for the original 747 in 1969",
+      "This is the latest in a series of 777X setbacks that keep pushing delivery dates further back",
+      "Major airlines including American, Emirates, and Vietnamese carriers have massive 777X orders worth tens of billions of dollars",
+      "Engine certification issues create cascading delays across entire production and delivery schedules for affected carriers"
+    ],
+    "related_articles": [
+      "Boeing 777X Hits New Certification Setback As Fix For Cracked GE9X Engine Seal Fails Tests",
+      "Boeing 777X hits new setback with GE forced to implement Plan B engine fix",
+      "How Boeing Got The 747 Certified In 1969 After Around 10 Months Of Development When Its Latest Jet Has Been Testing For 7 Years",
+      "A Little-Known Vietnamese Airline Has Just Ordered 20 Next-Generation Boeing 777X Widebody Jets",
+      "The Increasing Boeing 777X List Price That Led To Emirates' Massive $38 Billion Order Total"
+    ],
+    "angles": [
+      "Why is Boeing's most advanced jet taking longer to certify than planes from the 1960s, and what does this say about modern aviation complexity vs. regulatory burden?",
+      "How much financial risk are airlines taking by ordering these jets with no firm delivery dates, and what leverage does this give Boeing despite the program's troubles?",
+      "Is the 777X delay pushing airlines toward Airbus alternatives (like American's A350 consideration), and could this permanently shift market share?",
+      "What do the repeated 777X setbacks reveal about Boeing's manufacturing quality control and GE's engine development after the MAX crisis?",
+      "How are airlines managing customer expectations and fleet planning when their flagship widebody orders have no realistic delivery timeline?"
+    ]
+  }
+}
