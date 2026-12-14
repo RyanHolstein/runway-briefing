@@ -118,6 +118,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>The Guy Who Declared Himself Captain, Boeing's Engine Seal Problem, and a Very Bad Day on Scoot</title>
+      <description><![CDATA[A passenger dressed as a pilot on a Copa flight tries to pull rank on the actual flight crew, and it goes about as well as you'd expect. Boeing's 777X hits another certification wall as GE's fix for a cracked engine seal fails testing — meaning Plan B is now Plan A. Plus, a little-known Vietnamese airline drops $19.5 billion on jets, and a Scoot passenger has the worst possible thing happen to his seat.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-14.mp3" length="4141182" type="audio/mpeg"/>
+      <guid isPermaLink="false">defdefd8ecd8d6b1ef6f9eba1731245d</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>United's Flex Over Sapporo, JetBlue's Identity Crisis, and Qatar's Seat Chaos</title>
       <description><![CDATA[United just launched the first-ever US flight to Japan's ski country, and we dig into why that's part of a bigger pattern. Plus, why JetBlue keeps struggling despite doing almost everything right, Qatar Airways' plan to fix 25 different cabin layouts, and Air Canada flight attendants fighting back over sick leave discipline.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-13.mp3" length="4168767" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-19.mp3" length="3958535" type="audio/mpeg"/>
       <guid isPermaLink="false">9b179ba757ad4e467627d7c69cc4686e</guid>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>KLM's Ex-CEO Sets Business Class on Fire, Delta Piles Into LAX, and AirAsia Says It's Fine, Actually</title>
-      <description><![CDATA[A former KLM CEO becomes the star of his own airline's power bank nightmare somewhere over the Atlantic. Plus, Delta goes all in on Los Angeles with its biggest schedule ever, AirAsia insists it's not collapsing despite the government quietly lining up a backup plan, and a private jet broker sits on $150 million of your money while it "reviews things."]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-18.mp3" length="3948922" type="audio/mpeg"/>
-      <guid isPermaLink="false">a7573d9f48178e6e53c117ae118e32ef</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
