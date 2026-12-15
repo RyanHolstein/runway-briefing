@@ -14,6 +14,14 @@
     <atom:link href="https://RyanHolstein.github.io/runway-briefing/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Weekly Deep Dive: Boeing's 777X and the Seal That Won't Stay Sealed</title>
+      <description><![CDATA[GE's fix for a cracked engine seal on the 777X's GE9X engine just failed testing, forcing a scramble to "Plan B" and pushing an already seven-year certification saga even further out. Ryan and Hope dig into why Boeing's flagship widebody is taking longer to certify than the 747 did in 1969, who's exposed with billions in orders on the line, and whether this is the moment Airbus quietly wins the widebody war.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-12-14.mp3" length="19886123" type="audio/mpeg"/>
+      <guid isPermaLink="false">20772f5994078a7cd63774d8f73496c3</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Weekly Deep Dive: The A220's Freezing Fog Problem and What It Says About Who's Actually Watching the Skies</title>
       <description><![CDATA[The FAA hit the Airbus A220 with two emergency safety orders in a single week — first a mid-flight throttle jam, then a freezing fog takeoff ban tied to engine stall risk. Ryan and Hope dig into what's actually wrong with this plane, why Delta, JetBlue, and Breeze are suddenly staring down winter scheduling nightmares, and why this might say more about the FAA's oversight capacity than about Airbus engineering.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-12-07.mp3" length="20450367" type="audio/mpeg"/>
@@ -115,6 +123,14 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-09-07.mp3" length="19667949" type="audio/mpeg"/>
       <guid isPermaLink="false">63d9c8ec99001b56b4520d131bdbdc36</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Runway Briefing — JFK Runway Collision, Supersonic Skies Return, and Austrian's 16-Hour Hop to Perth</title>
+      <description><![CDATA[A terrifying pushback collision between an El Al Dreamliner and a Delta regional jet at JFK leaves three hurt and raises old questions about ramp safety. Plus, Congress finally kills the 53-year supersonic ban, a JAL 777 catches fire on takeoff roll at O'Hare, and Austrian Airlines joins the weird new club of airlines flying 16 hours nonstop to Perth.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-15.mp3" length="3672232" type="audio/mpeg"/>
+      <guid isPermaLink="false">1c8e044e3014d4b454f3854fa86afa46</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -795,22 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-21.mp3" length="3413934" type="audio/mpeg"/>
       <guid isPermaLink="false">cdf86833269da6480dbbe1bac73156e2</guid>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Boeing's Engineers Could Ground the 777X, Delta's Very Bad Day With a Casket, and United's Polaris Lounges Can't Keep Up</title>
-      <description><![CDATA[Boeing's engineers might walk out October 6th, and that could freeze the already-years-late 777X right when it needs to get certified. Plus, a heartbreaking story about Delta mishandling a family's loss, United's new 787s are so popular in business class that the lounges can't handle the crowd, and Finnair is about to fly one of the longest scheduled routes in the world.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-20.mp3" length="3475374" type="audio/mpeg"/>
-      <guid isPermaLink="false">477db976cc9860ebd59ae49a74b6f50e</guid>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Runway Briefing: Missile Strike Shuts Down Riyadh, Ukraine's Drone War Grounds Russian Airports, and American Finally Fixes Its Delay Lies</title>
-      <description><![CDATA[A Houthi missile slips past Saudi defenses and hits a fuel depot at Riyadh's main airport, and it's part of a bigger pattern of war zones rewriting flight maps. Plus, US airlines fight to keep China's carriers grounded, American finally admits rolling delays are a scam, and a fuel truck at JFK does some very expensive damage to an Air China 747.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-19.mp3" length="3958535" type="audio/mpeg"/>
-      <guid isPermaLink="false">9b179ba757ad4e467627d7c69cc4686e</guid>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
