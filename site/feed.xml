@@ -126,6 +126,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>LaGuardia's Timecard Scandal, SeaTac Sues Its Own City, and Southwest's Seven-Year Wait Finally Ends</title>
+      <description><![CDATA[Two air traffic controllers get fired for faking their timecards on the exact night a deadly Air Canada crash happened — and it's not a great look for the FAA. Plus, Seattle-Tacoma Airport takes the wild step of suing the city it literally lives in, five planes declare emergencies in brutal turbulence near Dulles, and Southwest finally gets its hands on the 737 MAX 7 after waiting since basically the first Obama administration.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-16.mp3" length="3993225" type="audio/mpeg"/>
+      <guid isPermaLink="false">292d26364a0ac066451aa7ef643efd10</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Runway Briefing — JFK Runway Collision, Supersonic Skies Return, and Austrian's 16-Hour Hop to Perth</title>
       <description><![CDATA[A terrifying pushback collision between an El Al Dreamliner and a Delta regional jet at JFK leaves three hurt and raises old questions about ramp safety. Plus, Congress finally kills the 53-year supersonic ban, a JAL 777 catches fire on takeoff roll at O'Hare, and Austrian Airlines joins the weird new club of airlines flying 16 hours nonstop to Perth.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-15.mp3" length="3672232" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-22.mp3" length="4122793" type="audio/mpeg"/>
       <guid isPermaLink="false">272636ef7c9af0393eb1fd92482d235c</guid>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Beijing's No-Fly Zone, Qatar Airways' Worst Crisis Ever, and UK Air Traffic Control Melts Down Again</title>
-      <description><![CDATA[A suicidal pilot crashes into one of Beijing's tallest towers, and China responds with a no-fly zone almost the size of Italy. Plus, Qatar Airways says the Iran war hit harder than COVID, UK air traffic control breaks for the second time in two weeks, and Delta has a rough weekend in the air and on the route map.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-21.mp3" length="3413934" type="audio/mpeg"/>
-      <guid isPermaLink="false">cdf86833269da6480dbbe1bac73156e2</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
