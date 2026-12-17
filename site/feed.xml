@@ -126,6 +126,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Congress Finally Fixes the DCA Crash Problem, Asiana Says Goodbye, and Milan Becomes an Airline Turf War</title>
+      <description><![CDATA[Congress passes a long-overdue safety bill forcing every aircraft to carry collision-avoidance tech — nearly two years after the deadly DCA mid-air crash it's meant to prevent. Plus, Asiana Airlines flies its last flight ever after 38 years, Emirates and ITA Airways start fighting over Milan, and Aer Lingus cabin crew plan to ruin Christmas for IAG's bottom line.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-17.mp3" length="3513407" type="audio/mpeg"/>
+      <guid isPermaLink="false">83f4a83022707d4ed62b1fbca3b41c27</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>LaGuardia's Timecard Scandal, SeaTac Sues Its Own City, and Southwest's Seven-Year Wait Finally Ends</title>
       <description><![CDATA[Two air traffic controllers get fired for faking their timecards on the exact night a deadly Air Canada crash happened — and it's not a great look for the FAA. Plus, Seattle-Tacoma Airport takes the wild step of suing the city it literally lives in, five planes declare emergencies in brutal turbulence near Dulles, and Southwest finally gets its hands on the 737 MAX 7 after waiting since basically the first Obama administration.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-16.mp3" length="3993225" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-23.mp3" length="3700654" type="audio/mpeg"/>
       <guid isPermaLink="false">0cc77b3b2c1e42f42af89f23de4a68de</guid>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>FAA's Fiber Line Fiasco, America Threatens to Ground Iran's Airlines, and Air New Zealand Pilots Throw Hands in San Francisco</title>
-      <description><![CDATA[A cut fiber cable takes down the Northeast's airspace and cancels over a thousand flights in one day. Plus, the US threatens to cut off fuel to any airport that services Iranian planes, two Air New Zealand pilots get into it on a layover and strand a planeful of passengers for 14 hours, and American's building a four-and-a-half-billion-dollar terminal in Phoenix.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-22.mp3" length="4122793" type="audio/mpeg"/>
-      <guid isPermaLink="false">272636ef7c9af0393eb1fd92482d235c</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
