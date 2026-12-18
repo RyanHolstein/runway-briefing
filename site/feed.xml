@@ -126,6 +126,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>LaGuardia's Firing Story Falls Apart, Boeing's Air Force One Nightmare, and Air Canada Flight Attendants Get Bad News From Ottawa</title>
+      <description><![CDATA[Turns out those LaGuardia air traffic controllers weren't actually fired after all — so what's really going on with accountability for that deadly crash? Plus, Boeing's Air Force One disaster gets even worse, Canada hands airlines a new weapon against striking flight attendants, and a United 787 to Sydney makes an unplanned 10-hour pit stop in paradise.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-18.mp3" length="4052993" type="audio/mpeg"/>
+      <guid isPermaLink="false">7bdf18fd12589f133b60c7ce09e5bf65</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Congress Finally Fixes the DCA Crash Problem, Asiana Says Goodbye, and Milan Becomes an Airline Turf War</title>
       <description><![CDATA[Congress passes a long-overdue safety bill forcing every aircraft to carry collision-avoidance tech — nearly two years after the deadly DCA mid-air crash it's meant to prevent. Plus, Asiana Airlines flies its last flight ever after 38 years, Emirates and ITA Airways start fighting over Milan, and Aer Lingus cabin crew plan to ruin Christmas for IAG's bottom line.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-17.mp3" length="3513407" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-24.mp3" length="3197431" type="audio/mpeg"/>
       <guid isPermaLink="false">0baa9c647a5892e7d9947ee99268808b</guid>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Qantas Finally Books New York, United Bets Big on Skinny Jets, and Virgin Australia's Crew Are Done Being Nice</title>
-      <description><![CDATA[Qantas locks in its second Project Sunrise route and it's a doozy — Sydney to JFK, nonstop, starting 2028. Plus, United loads up an A321XLR with lie-flat seats for a brutal transatlantic route Air Canada already tried and failed, Virgin Australia's cabin crew are calling in sick in droves, and stranded CrowdStrike passengers take their fight to the Supreme Court.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-23.mp3" length="3700654" type="audio/mpeg"/>
-      <guid isPermaLink="false">0cc77b3b2c1e42f42af89f23de4a68de</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
