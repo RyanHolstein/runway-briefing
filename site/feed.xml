@@ -126,6 +126,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Delta's Double Diversion, Qantas Pilots Walk Off the Job, and the FAA Gets Nervous About Frozen Fog</title>
+      <description><![CDATA[Delta has back-to-back scary moments over the Atlantic and over Texas in the same 24 hours — one overspeed in turbulence, one engine fault that sounds way worse than it probably was. Plus, the FAA quietly bans A220 takeoffs in frozen fog over an engine problem the A220 doesn't even have, Qantas's A220 pilots walk out right before the holidays, and SkyWest pilots sue over an eighty-thousand-dollar "please don't quit" fee.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-20.mp3" length="3940562" type="audio/mpeg"/>
+      <guid isPermaLink="false">f5870df9f1e7847ba8f5dc00dd85652f</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Emirates Gives Up on the 777X, American Strands Teenagers, and WestJet Gets Stuck in Traffic</title>
       <description><![CDATA[Emirates officially writes off the Boeing 777X for all of 2027 after GE's engine fix fails — so what does the Gulf's biggest airline fly instead? Plus, American Airlines gets dragged online for stranding unaccompanied teens overnight, an Air France 777 declares an emergency over Iceland, and WestJet's inaugural flight gets cancelled because the crew got stuck in traffic.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-19.mp3" length="3364196" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-26.mp3" length="3628765" type="audio/mpeg"/>
       <guid isPermaLink="false">15c556039ce3854eb5071b8c7548f639</guid>
       <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Air France Gets Bumped From Denver, Spirit Sells Its Last Plane, and a Senator Discovers Furries</title>
-      <description><![CDATA[United's new Denver-Paris route just pushed Air France out of the market entirely — a perfect case study in what happens when a hub carrier flexes. Plus, Spirit Airlines sells off its very last aircraft for $668 million, Airbus finds a corrosion defect in hundreds of A321neos, Dubai and Iran trade airspace bans, and a U.S. senator delivers the most bizarre aviation safety warning we've heard all year.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-25.mp3" length="4197608" type="audio/mpeg"/>
-      <guid isPermaLink="false">36b3b257b26c657464ffa62bb05a65c9</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
