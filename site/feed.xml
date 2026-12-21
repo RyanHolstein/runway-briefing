@@ -126,6 +126,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>SeaTac's Nine-Hour Nightmare, United's Phone Call Meltdown, and American's War on Christmas Socks</title>
+      <description><![CDATA[A snowstorm and one lonely snowplow turn SeaTac into a parking lot, with passengers stuck on planes for over nine hours. Plus, a United flight to Newark gets torched by one passenger's refusal to hit airplane mode, Japan Airlines rethinks how flight attendants handle turbulence after a broken foot, and American Airlines picks a fight with Santa hats.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-21.mp3" length="3518005" type="audio/mpeg"/>
+      <guid isPermaLink="false">dedffe9aed5c8714baf5f804665878de</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Delta's Double Diversion, Qantas Pilots Walk Off the Job, and the FAA Gets Nervous About Frozen Fog</title>
       <description><![CDATA[Delta has back-to-back scary moments over the Atlantic and over Texas in the same 24 hours — one overspeed in turbulence, one engine fault that sounds way worse than it probably was. Plus, the FAA quietly bans A220 takeoffs in frozen fog over an engine problem the A220 doesn't even have, Qantas's A220 pilots walk out right before the holidays, and SkyWest pilots sue over an eighty-thousand-dollar "please don't quit" fee.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-20.mp3" length="3940562" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-27.mp3" length="3437758" type="audio/mpeg"/>
       <guid isPermaLink="false">380360cdb3c18473352e332cac8fbe0a</guid>
       <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Pueblo's $7 Million Empty Flight, Air Baltic Hides the Sick Bags, and American Fights a Refund It Clearly Owes</title>
-      <description><![CDATA[A tiny Colorado airport gets a taxpayer-funded flight nobody's flying, Air Baltic's bankruptcy cost-cutting gets weirdly specific, and American Airlines goes to court over an $8,000 refund. Plus Avelo picks a fight at Dallas's newest airport, and a quick update on Spirit's fire sale.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-26.mp3" length="3628765" type="audio/mpeg"/>
-      <guid isPermaLink="false">15c556039ce3854eb5071b8c7548f639</guid>
-      <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
