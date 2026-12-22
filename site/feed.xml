@@ -14,6 +14,14 @@
     <atom:link href="https://RyanHolstein.github.io/runway-briefing/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+      <title>Weekly Deep Dive: Boeing's 777X Crisis Just Got Worse — Inside GE's Failed Fix and the Billion-Dollar Fallout</title>
+      <description><![CDATA[Emirates has officially given up on receiving any Boeing 777X jets in 2027, after GE's attempted fix for a cracked engine seal failed certification testing — forcing the program into an undefined "Plan B." Ryan and Hope dig into what's actually broken, why a brand-new Vietnamese airline just ordered 20 of these planes anyway, and whether Airbus is about to inherit the widebody market by default.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-12-21.mp3" length="19149678" type="audio/mpeg"/>
+      <guid isPermaLink="false">4bb0c82f86de0c799515a6466663ddd6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Weekly Deep Dive: Boeing's 777X and the Seal That Won't Stay Sealed</title>
       <description><![CDATA[GE's fix for a cracked engine seal on the 777X's GE9X engine just failed testing, forcing a scramble to "Plan B" and pushing an already seven-year certification saga even further out. Ryan and Hope dig into why Boeing's flagship widebody is taking longer to certify than the 747 did in 1969, who's exposed with billions in orders on the line, and whether this is the moment Airbus quietly wins the widebody war.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-12-14.mp3" length="19886123" type="audio/mpeg"/>
@@ -123,6 +131,14 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/weekly-2026-09-07.mp3" length="19667949" type="audio/mpeg"/>
       <guid isPermaLink="false">63d9c8ec99001b56b4520d131bdbdc36</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Asiana Disappears, Boeing's 777X Inches Forward, and Qantas Goes Big (And Weird) on Long-Haul</title>
+      <description><![CDATA[Asiana Airlines officially vanishes into Korean Air after almost two decades of trying to compete with it — the ultimate "if you can't beat 'em" story. Plus, Boeing's 777X hits a testing milestone but still can't do the one thing that actually matters, Qantas quietly pulls off two wild long-haul moves in the same week, and an American Eagle flight attendant gets fired for allegedly "refusing" a drug test she clearly took. Twice.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-22.mp3" length="3923007" type="audio/mpeg"/>
+      <guid isPermaLink="false">34fbb7e3f6f8d1aa94b051a18511626d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -795,22 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-29.mp3" length="3619570" type="audio/mpeg"/>
       <guid isPermaLink="false">c69fb4d2bbc44887e5bb88b2b9e6eb21</guid>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Frontier's $209 Million Fleet Mess, United Trash-Talks Itself, and Sanctions Ground Iran's Airlines</title>
-      <description><![CDATA[Frontier hands back two dozen jets and eats a massive charge — and it's not really about the guy they fired. Iran's airlines lose access to airports across the Middle East overnight, three separate "fume events" hit Delta and Hawaiian in one weekend, and United's CEO roasts Delta's Pacific strategy while running the exact same playbook himself.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-28.mp3" length="4055084" type="audio/mpeg"/>
-      <guid isPermaLink="false">36a1a2c809de4eec81fde3d3ad63f7d6</guid>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Runway Briefing — Boeing's $36 Billion Headache, American's Widebody Gap, and O'Leary's €150 Million Pay Day</title>
-      <description><![CDATA[Boeing lands the biggest order of the year and still can't catch a break on the 737 MAX. American Airlines is quietly boxed into a corner on its next widebody jet, Ryanair shareholders stage a revolt that doesn't actually change anything, and Heathrow's third runway slips yet again — this time to 2039. Plus, Boston airlines are flying with extra gas in the tank because of a nor'easter.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-27.mp3" length="3437758" type="audio/mpeg"/>
-      <guid isPermaLink="false">380360cdb3c18473352e332cac8fbe0a</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
