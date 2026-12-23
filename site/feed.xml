@@ -134,6 +134,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>United's Mega Expansion, JetBlue's Rough Week, and Pilots Say "Still Not Enough"</title>
+      <description><![CDATA[United announces its biggest international expansion ever, while JetBlue can't catch a break between a sneaky FAA capacity deal and a $250,000 bribe to keep flight attendants from calling in sick. Plus, Alaska and Hawaiian pilots reject a deal paying captains almost $500 an hour, the FAA tells San Diego to slow its roll despite a $3.8 billion terminal overhaul, and a court ruling at Reagan National turns into a surprising three-way slot fight.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-23.mp3" length="3627092" type="audio/mpeg"/>
+      <guid isPermaLink="false">06b61ca242ff18af1ad48e3ff579fe49</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Asiana Disappears, Boeing's 777X Inches Forward, and Qantas Goes Big (And Weird) on Long-Haul</title>
       <description><![CDATA[Asiana Airlines officially vanishes into Korean Air after almost two decades of trying to compete with it — the ultimate "if you can't beat 'em" story. Plus, Boeing's 777X hits a testing milestone but still can't do the one thing that actually matters, Qantas quietly pulls off two wild long-haul moves in the same week, and an American Eagle flight attendant gets fired for allegedly "refusing" a drug test she clearly took. Twice.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-22.mp3" length="3923007" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-30.mp3" length="4008272" type="audio/mpeg"/>
       <guid isPermaLink="false">033869f4ff58c21882134b54f55561d8</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Runway Briefing — Alaska Bets Big on Beds, Boeing's MAX 10 Gets Benched Again, and a Tiny Island Runway Nobody's Heard Of</title>
-      <description><![CDATA[Alaska Airlines just dropped its biggest product overhaul ever — lie-flat seats on 737s, new suites, new lounges, the works — as it tries to catch up to the big three. Meanwhile Boeing's 737 MAX 10 hits another delay after United and Southwest straight-up refuse to take jets with a software bug Boeing sat on for two years. Plus, why a runway on a tiny Pacific atoll matters way more than it should, and Canada's airports might be about to get a $36 billion new landlord.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-29.mp3" length="3619570" type="audio/mpeg"/>
-      <guid isPermaLink="false">c69fb4d2bbc44887e5bb88b2b9e6eb21</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
