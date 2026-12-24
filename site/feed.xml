@@ -134,6 +134,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>American's $8K Bribe, Alaska's Slot Nightmare, and Lufthansa Turns 100 By Getting Smaller</title>
+      <description><![CDATA[American Airlines pays out eight grand a seat to get people off a sold-out flight to Shanghai, and honestly, good for those passengers. Plus, Alaska Airlines has the worst week in aviation — losing in court, leaking secret European routes, and admitting its own frequent flyers get second-class treatment. And Lufthansa celebrates its 100th birthday by cutting a third of its shorthaul fleet and a thousand jobs.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-24.mp3" length="3793440" type="audio/mpeg"/>
+      <guid isPermaLink="false">ff7a8ac27a795f4e781402b32f627132</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>United's Mega Expansion, JetBlue's Rough Week, and Pilots Say "Still Not Enough"</title>
       <description><![CDATA[United announces its biggest international expansion ever, while JetBlue can't catch a break between a sneaky FAA capacity deal and a $250,000 bribe to keep flight attendants from calling in sick. Plus, Alaska and Hawaiian pilots reject a deal paying captains almost $500 an hour, the FAA tells San Diego to slow its roll despite a $3.8 billion terminal overhaul, and a court ruling at Reagan National turns into a surprising three-way slot fight.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-23.mp3" length="3627092" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-01.mp3" length="3222927" type="audio/mpeg"/>
       <guid isPermaLink="false">e686f593094878b5108c6839bc101080</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Runway Briefing — A Cockpit Attack Over Israel, Delta's Musk Meltdown, and American Squeezes More Seats Onto Its Fancy Jet</title>
-      <description><![CDATA[A Flydubai flight from Dubai to Tel Aviv nearly ends in disaster when one pilot allegedly tries to kill the other mid-flight — and off-duty pilots save the day. Plus, Delta's CEO reportedly torches Elon Musk to explain why Delta skipped Starlink, American strips down its most exclusive narrowbody jet, and Alaska keeps stacking up big moves days after its big product reveal.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-09-30.mp3" length="4008272" type="audio/mpeg"/>
-      <guid isPermaLink="false">033869f4ff58c21882134b54f55561d8</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
