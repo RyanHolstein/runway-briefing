@@ -134,6 +134,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Episode title — United's Fuel Math Fails, Delta's Cockpit Confusion, and Boeing's Math Problem</title>
+      <description><![CDATA[United has a rough one — an 8-hour delay from loading too much fuel, and a viral headache that ended in an ambulance. Plus, a mystery man wanders into a Delta cockpit on Christmas morning, Boeing explains why it can't build more 737 MAXs even though it desperately wants to, and American's former commercial chief resurfaces at United's loyalty program.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-26.mp3" length="3529708" type="audio/mpeg"/>
+      <guid isPermaLink="false">5b8d378c4ae1d74e91afc127daf2b56e</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Delta's $8,000 Mystery Charge, Thailand's Stranded Iranian Passengers, and the Loneliest Job on Christmas</title>
       <description><![CDATA[It's Christmas Day, and Delta's having quite the week — a passenger's $113 flight somehow turned into an $8,000 withdrawal, and a jet slid off a taxiway in Minneapolis. Plus, stranded Iranian passengers in Thailand get a wild runaround after their airline gets suspended, Mexico clears a massive airline merger with some serious strings attached, and we take a minute for the thousands of flight attendants spending today alone in a hotel room.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-25.mp3" length="3523021" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-03.mp3" length="3677666" type="audio/mpeg"/>
       <guid isPermaLink="false">0cc47d21288c522de95efb40a966aacf</guid>
       <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Flydubai's Captain Breaks His Silence, American Starlink Goes All-In, and Southwest's Bag Fee Lawsuit Gets Dodged</title>
-      <description><![CDATA[The flydubai captain who survived a mid-air stabbing describes fighting to open a bulletproof cockpit door with 184 lives on the line. Plus, American may be about to out-wifi Delta on every single plane, United keeps chipping away at what "first class" even means, Southwest wiggles out of a bag fee lawsuit with a very convenient new rule, and Thai Airways learns the hard way that lost luggage can cost you your job.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-02.mp3" length="3861151" type="audio/mpeg"/>
-      <guid isPermaLink="false">a6f00385ef5aae9b4d1d130986ddf4fb</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
