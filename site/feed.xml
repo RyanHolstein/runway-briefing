@@ -134,6 +134,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>United's Flight Control Scare, SFO's Nine-Hour Meltdown, and Pilots Say "No" to Alaska-Hawaiian</title>
+      <description><![CDATA[A 32-year-old United 757 declares an emergency over Newark with a flight control issue, and we dig into why that's scarier than your average delay. Plus, San Francisco turns into a nine-hour nightmare thanks to a storm and a controller shortage, Alaska and Hawaiian pilots torpedo a contract two years in the making, and an Air France 777 in Miami just... stops answering the phone.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-27.mp3" length="3141842" type="audio/mpeg"/>
+      <guid isPermaLink="false">c6a2f8083856974ddd7e7cfc97b0b573</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode title — United's Fuel Math Fails, Delta's Cockpit Confusion, and Boeing's Math Problem</title>
       <description><![CDATA[United has a rough one — an 8-hour delay from loading too much fuel, and a viral headache that ended in an ambulance. Plus, a mystery man wanders into a Delta cockpit on Christmas morning, Boeing explains why it can't build more 737 MAXs even though it desperately wants to, and American's former commercial chief resurfaces at United's loyalty program.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-26.mp3" length="3529708" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-04.mp3" length="3730329" type="audio/mpeg"/>
       <guid isPermaLink="false">a87002cdf1beca88f0490031681622cf</guid>
       <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Flydubai's Vetting Scandal, Frontier's Fake Boarding Pass Guy, and the UK's Half-Baked Fee Ban</title>
-      <description><![CDATA[The flydubai cockpit attacker was reportedly banned from flying at a previous airline over extremism concerns — so how did he end up in a 737 cockpit anyway? Plus, a Frontier flight gets deplaned over a guy with a fake boarding pass, and the UK promises to ban "rip-off" airline fees while quietly keeping some of the highest aviation taxes on Earth.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-03.mp3" length="3677666" type="audio/mpeg"/>
-      <guid isPermaLink="false">0cc47d21288c522de95efb40a966aacf</guid>
-      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
