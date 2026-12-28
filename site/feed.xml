@@ -134,6 +134,14 @@
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>F-35s Hit Havana, Airlines Keep Flying Anyway, and Delta's Near-Miss Over Kansas</title>
+      <description><![CDATA[The US military strikes a shipyard in Havana and somehow American jets were still cruising over Cuba minutes later. Plus, a Delta flight comes within 700 feet of a private jet over Kansas, Virginia senators try to strangle DCA to protect United's other hub, and two American Airlines passengers get left behind on Christmas after literally volunteering to help.]]></description>
+      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-28.mp3" length="3540993" type="audio/mpeg"/>
+      <guid isPermaLink="false">32b7bca70e4c6f8516af759d5059c653</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>United's Flight Control Scare, SFO's Nine-Hour Meltdown, and Pilots Say "No" to Alaska-Hawaiian</title>
       <description><![CDATA[A 32-year-old United 757 declares an emergency over Newark with a flight control issue, and we dig into why that's scarier than your average delay. Plus, San Francisco turns into a nine-hour nightmare thanks to a storm and a controller shortage, Alaska and Hawaiian pilots torpedo a contract two years in the making, and an Air France 777 in Miami just... stops answering the phone.]]></description>
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-12-27.mp3" length="3141842" type="audio/mpeg"/>
@@ -803,14 +811,6 @@
       <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-05.mp3" length="3516334" type="audio/mpeg"/>
       <guid isPermaLink="false">1808a1bf4c8392aa3e642d9b58683f72</guid>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Holiday Fares Spike, United Picks a Wi-Fi Fight With Delta, and Vegas Can't Catch a Break</title>
-      <description><![CDATA[Thanksgiving and Christmas airfares are hitting decade highs as airlines quietly shrink their schedules — we break down why "controlled capacity" is code for higher prices. Plus, United takes a very public shot at Delta over inflight Wi-Fi, flight attendants push back on a "too sick to vacation" memo, and Las Vegas can't figure out why cheaper rooms aren't bringing people back.]]></description>
-      <enclosure url="https://RyanHolstein.github.io/runway-briefing/episodes/2026-10-04.mp3" length="3730329" type="audio/mpeg"/>
-      <guid isPermaLink="false">a87002cdf1beca88f0490031681622cf</guid>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
